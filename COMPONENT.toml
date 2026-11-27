@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-lookerstudio"
+version = "0.1.0"
+category = "data-science"
+description = "Looker Studio report and datasource connector for SigmaOS"
