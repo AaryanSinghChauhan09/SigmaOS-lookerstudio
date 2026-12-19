@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lookerstudio-maintenance
-description: Maintain SigmaOS-lookerstudio (system): Looker Studio report and datasource connector for SigmaOS
+description: "Maintain SigmaOS-lookerstudio (system): Looker Studio report and datasource connector for SigmaOS"
 ---
 
 # SigmaOS-lookerstudio Maintenance & Parity Skill
