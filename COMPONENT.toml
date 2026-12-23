@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-lookerstudio"
 version = "0.1.0"
-category = "data-science"
+category = "Data Engineering"
 description = "Looker Studio report and datasource connector for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
